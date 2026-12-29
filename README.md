@@ -8,6 +8,9 @@ Examine, diagnose and treat sick zoo animals with the right tool on the right sp
 
 **Play it:** https://wild-ward-clinic.vercel.app
 
+
+![wild-ward-clinic Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Faithful case loop** — EXAMINE with diagnostic tools on
