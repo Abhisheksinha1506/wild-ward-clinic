@@ -9,7 +9,7 @@ Examine, diagnose and treat sick zoo animals with the right tool on the right sp
 **Play it:** https://wild-ward-clinic.vercel.app
 
 
-![wild-ward-clinic Architecture](docs/architecture.svg)
+![Screenshot of Wild Ward Clinic](docs/screenshot.jpg)
 
 ## Features
 
